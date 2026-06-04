@@ -1,5 +1,5 @@
 import Navbar from '../components/Navbar'
-import RateLimitedUI from '../components/rateLimitedUI'
+import RateLimitedUI from "../components/RateLimitedUI";
 import { useState } from 'react'
 import { useEffect } from 'react'
 import axios from"axios" 
