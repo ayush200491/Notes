@@ -3,6 +3,7 @@ import{ Routes, Route } from 'react-router-dom'
 import HomePage from "./pages/HomePage"
 import CreatePage from "./pages/CreatePage"
 import NoteDetailPage from "./pages/NoteDetailPage"
+import { SpeedInsights } from '@vercel/speed-insights/react'
 
 const App = () => {
   return (
@@ -16,7 +17,7 @@ const App = () => {
         <Route path = "/create" element = {<CreatePage />} />
         <Route path = "/notes/:id" element = {<NoteDetailPage />} />
       </Routes>
-      
+      <SpeedInsights />
     </div>
   )
 }
