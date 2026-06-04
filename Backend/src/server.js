@@ -13,13 +13,7 @@ const PORT = process.env.PORT  || 5001;
 
 
 //midlleware
-app.use(cors({
-  origin: [
-    "http://localhost:5173",
-    "https://your-project-name.vercel.app"
-  ],
-  credentials: true
-}));
+app.use(cors());
 app.use(express.json()); //this middleware is used to parse the incoming JSON bodies.: req.body 
 app.use(rateLimiter);
 
